@@ -1,0 +1,7 @@
+C:\~REPOs\T - OptimateUpdateAssistant\pub\OptimateUpdateAssistant.pdb
+C:\~REPOs\T - OptimateUpdateAssistant\pub\D3DCompiler_47_cor3.dll
+C:\~REPOs\T - OptimateUpdateAssistant\pub\PenImc_cor3.dll
+C:\~REPOs\T - OptimateUpdateAssistant\pub\PresentationNative_cor3.dll
+C:\~REPOs\T - OptimateUpdateAssistant\pub\vcruntime140_cor3.dll
+C:\~REPOs\T - OptimateUpdateAssistant\pub\wpfgfx_cor3.dll
+C:\~REPOs\T - OptimateUpdateAssistant\pub\OptimateUpdateAssistant.exe

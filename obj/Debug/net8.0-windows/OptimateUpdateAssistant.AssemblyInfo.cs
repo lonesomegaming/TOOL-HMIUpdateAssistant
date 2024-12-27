@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OptimateUpdateAssistant")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3728d6da4a8c335a3b733d1152f9c7ebfda93874")]
 [assembly: System.Reflection.AssemblyProductAttribute("OptimateUpdateAssistant")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OptimateUpdateAssistant")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

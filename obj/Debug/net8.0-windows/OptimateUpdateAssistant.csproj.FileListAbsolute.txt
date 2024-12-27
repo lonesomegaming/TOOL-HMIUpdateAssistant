@@ -21,3 +21,27 @@ C:\~REPOs\T - OptimateUpdate Assistant\OptimateUpdateAssistant\obj\Debug\net8.0-
 C:\~REPOs\T - OptimateUpdate Assistant\OptimateUpdateAssistant\obj\Debug\net8.0-windows\OptimateUpdateAssistant.genruntimeconfig.cache
 C:\~REPOs\T - OptimateUpdate Assistant\OptimateUpdateAssistant\obj\Debug\net8.0-windows\ref\OptimateUpdateAssistant.dll
 C:\~REPOs\T - OptimateUpdate Assistant\OptimateUpdateAssistant\obj\Debug\net8.0-windows\OptimateUpdateAssistant.OptimateUpdateAssistant.resources
+C:\~REPOs\T - OptimateUpdateAssistant\bin\Debug\net8.0-windows\OptimateUpdateAssistant.exe
+C:\~REPOs\T - OptimateUpdateAssistant\bin\Debug\net8.0-windows\OptimateUpdateAssistant.deps.json
+C:\~REPOs\T - OptimateUpdateAssistant\bin\Debug\net8.0-windows\OptimateUpdateAssistant.runtimeconfig.json
+C:\~REPOs\T - OptimateUpdateAssistant\bin\Debug\net8.0-windows\OptimateUpdateAssistant.dll
+C:\~REPOs\T - OptimateUpdateAssistant\bin\Debug\net8.0-windows\OptimateUpdateAssistant.pdb
+C:\~REPOs\T - OptimateUpdateAssistant\bin\Debug\net8.0-windows\Microsoft.WindowsAPICodePack.Core.dll
+C:\~REPOs\T - OptimateUpdateAssistant\bin\Debug\net8.0-windows\Microsoft.WindowsAPICodePack.ExtendedLinguisticServices.dll
+C:\~REPOs\T - OptimateUpdateAssistant\bin\Debug\net8.0-windows\Microsoft.WindowsAPICodePack.Sensors.dll
+C:\~REPOs\T - OptimateUpdateAssistant\bin\Debug\net8.0-windows\Microsoft.WindowsAPICodePack.Shell.dll
+C:\~REPOs\T - OptimateUpdateAssistant\bin\Debug\net8.0-windows\Microsoft.WindowsAPICodePack.ShellExtensions.dll
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\OptimateUpdateAssistant.csproj.AssemblyReference.cache
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\OptimateUpdateAssistant.OptimateUpdateAssistant.resources
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\OptimateUpdateAssistant.csproj.GenerateResource.cache
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\OptimateUpdateAssistant.GeneratedMSBuildEditorConfig.editorconfig
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\OptimateUpdateAssistant.AssemblyInfoInputs.cache
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\OptimateUpdateAssistant.AssemblyInfo.cs
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\OptimateUpdateAssistant.csproj.CoreCompileInputs.cache
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\OptimateUpdateAssistant.sourcelink.json
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\Optimate.D7833F27.Up2Date
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\OptimateUpdateAssistant.dll
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\refint\OptimateUpdateAssistant.dll
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\OptimateUpdateAssistant.pdb
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\OptimateUpdateAssistant.genruntimeconfig.cache
+C:\~REPOs\T - OptimateUpdateAssistant\obj\Debug\net8.0-windows\ref\OptimateUpdateAssistant.dll

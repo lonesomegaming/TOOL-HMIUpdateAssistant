@@ -2990,11 +2990,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\~REPOs\\T - OptimateUpdate Assistant\\OptimateUpdateAssistant\\OptimateUpdateAssistant.csproj",
+      "projectUniqueName": "C:\\~REPOs\\T - OptimateUpdateAssistant\\OptimateUpdateAssistant.csproj",
       "projectName": "OptimateUpdateAssistant",
-      "projectPath": "C:\\~REPOs\\T - OptimateUpdate Assistant\\OptimateUpdateAssistant\\OptimateUpdateAssistant.csproj",
+      "projectPath": "C:\\~REPOs\\T - OptimateUpdateAssistant\\OptimateUpdateAssistant.csproj",
       "packagesPath": "C:\\Users\\hunter.rollinger\\.nuget\\packages\\",
-      "outputPath": "C:\\~REPOs\\T - OptimateUpdate Assistant\\OptimateUpdateAssistant\\obj\\",
+      "outputPath": "C:\\~REPOs\\T - OptimateUpdateAssistant\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
